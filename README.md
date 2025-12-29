@@ -14,11 +14,11 @@ npm install --save-dev nodemon
 ### 2. Setup Environment
 Create a `.env` file:
 ```env
-PORT=3000
-MONGODB_URI=mongodb://localhost:27017/wallet_rewards_db
-JWT_SECRET=zpn4DLIz+LCElea/kN/JwxV4PFihJjtkZPpo
-JWT_EXPIRE=7d
-NODE_ENV=development
+PORT=
+MONGODB_URI=
+JWT_SECRET=
+JWT_EXPIRE=
+NODE_ENV=
 ```
 
 ### 3. Initialize Database
